@@ -1,0 +1,65 @@
+:root {
+  /* Color — foreground */
+  --color-fg-default: #27272a;
+  --color-fg-subtle: #65656c;
+  --color-fg-accent: #fe5000;
+  --color-fg-positive: #3fbe65;
+  --color-fg-warning: #f7d000;
+  --color-fg-negative: #dc343b;
+
+  /* Color — background */
+  --color-bg-default: #ffffff;
+  --color-bg-subtle: #f8f8f6;
+  --color-bg-skeleton: #efeeeb;
+  --color-bg-cell: rgba(255, 255, 255, 0.56);
+  --color-bg-positive: #3fbe65;
+  --color-bg-positive-subtle: #d1f0da;
+  --color-bg-warning: #f7d000;
+  --color-bg-warning-subtle: #fff3ad;
+  --color-bg-negative: #dc343b;
+  --color-bg-negative-subtle: #f8d8d9;
+
+  /* Color — border */
+  --color-border-default: #efeeeb;
+
+  /* Color — status scales */
+  --color-green-600: #3fbe65;
+  --color-green-200: #d1f0da;
+  --color-yellow-600: #f7d000;
+  --color-yellow-200: #fff3ad;
+  --color-red-600: #dc343b;
+  --color-red-200: #f8d8d9;
+
+  /* Typography */
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+
+  --text-base-size: 16px;
+  --text-base-line-height: 24px;
+  --text-2xl-size: 24px;
+  --text-2xl-line-height: 32px;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-1-5: 6px;
+  --space-2: 8px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Radius */
+  --radius-xs: 8px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 18px;
+  --radius-full: 999px;
+
+  --shadow-xs: 0 1px 2px 0 #0000000d;
+
+  --duration-value: 200ms;
+  --duration-panel: 250ms;
+  --duration-shimmer: 1500ms;
+}

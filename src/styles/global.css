@@ -1,0 +1,43 @@
+@import "./tokens.css";
+
+/* Minimal reset — extend or replace with your own styling approach. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--text-base-size);
+  line-height: var(--text-base-line-height);
+  background: var(--color-bg-default);
+  color: var(--color-fg-default);
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings:
+    "lnum" 1,
+    "tnum" 1;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}

@@ -1,0 +1,13 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-2);
+}
+
+.header__greeting {
+  color: var(--color-fg-subtle);
+}
+
+.header__spot {
+  color: var(--color-fg-accent);
+}

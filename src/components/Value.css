@@ -1,0 +1,22 @@
+.value {
+  display: inline-block;
+  animation: value-swap var(--duration-value) ease-out;
+}
+
+@keyframes value-swap {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .value {
+    animation: none;
+  }
+}

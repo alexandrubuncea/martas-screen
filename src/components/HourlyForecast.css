@@ -1,0 +1,77 @@
+.hourly-forecast {
+  display: flex;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-1);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-left: calc(148px + var(--space-2) + var(--space-1));
+}
+
+.hourly-forecast__labels {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: var(--space-2);
+  width: 148px;
+  padding-block: var(--space-1);
+  background: var(--color-bg-subtle);
+  box-shadow: calc(var(--space-1) * -1) 0 0 var(--color-bg-subtle);
+}
+
+.hourly-forecast__spacer {
+  height: var(--space-10);
+}
+
+.hourly-forecast__label {
+  display: flex;
+  gap: var(--space-1-5);
+  align-items: center;
+  padding: var(--space-2) var(--space-1);
+}
+
+.hourly-forecast__icon {
+  flex-shrink: 0;
+  width: var(--space-6);
+  height: var(--space-6);
+}
+
+.hourly-forecast__hour {
+  display: flex;
+  flex: 0 0 84px;
+  flex-direction: column;
+  gap: var(--space-2);
+  align-items: center;
+  padding: var(--space-1);
+  border-radius: var(--radius-sm);
+  scroll-snap-align: start;
+}
+
+.hourly-forecast__hour[data-verdict="good"] {
+  background: var(--color-bg-positive-subtle);
+}
+
+.hourly-forecast__hour[data-verdict="low-tide"] {
+  background: var(--color-bg-warning-subtle);
+}
+
+.hourly-forecast__hour[data-verdict="not-good"] {
+  background: var(--color-bg-negative-subtle);
+}
+
+.hourly-forecast__heading {
+  width: 100%;
+  padding: var(--space-2) var(--space-1);
+  font-weight: var(--font-weight-bold);
+  text-align: center;
+}
+
+.hourly-forecast__cell {
+  width: 100%;
+  padding: var(--space-2) var(--space-1);
+  border-radius: var(--radius-xs);
+  background: var(--color-bg-cell);
+  text-align: center;
+}
